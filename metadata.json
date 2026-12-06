@@ -1,0 +1,8 @@
+{
+  "name": "BinhPhuoc Cashew",
+  "description": "Single-origin Vietnamese cashew exporter and artisanal roaster. Supplying AFI-grade white kernels (W180–W320) and gourmet wood-roasted cashews from Binh Phuoc.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,247 @@
+<!DOCTYPE html><html lang="vi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vùng nguyên liệu &amp; Chế biến Mobile — BinhPhuoc Cashew</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="125e698bf0a2a438===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-cream': '#F9F6F0',
+        'roasted-cashew': '#5C3A21',
+        'antique-gold': '#C59B5F',
+        'charcoal-ink': '#1E1E1E',
+        'gold-text': '#60410C',
+        'gold-tint': '#FFEEDC',
+        'primary': '#5C3A21',
+        'on-primary': '#F9F6F0',
+        'primary-container': '#F1DFD5',
+        'on-primary-container': '#2F1502',
+        'secondary': '#C59B5F',
+        'on-secondary': '#1E1E1E',
+        'secondary-container': '#FFEEDC',
+        'on-secondary-container': '#442B00',
+        'surface': '#F9F6F0',
+        'surface-container-lowest': '#FEFCF9',
+        'surface-container-low': '#F3F0EA',
+        'surface-container': '#E5E2DC',
+        'on-surface': '#1E1E1E',
+        'on-surface-variant': '#50443D',
+        'outline': '#82746C',
+        'outline-variant': '#D4C3B9',
+        'success': '#234D52',
+        'on-success': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-md': '64px',
+        'section-lg': '96px',
+        'page-margin': '48px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '70px', letterSpacing: '-1px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-md': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '1.2px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '320ms',
+        'surface-exit': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Mobile Shared Header -->
+    <header class="sticky top-0 z-40 bg-surface border-b border-outline-variant">
+      <div class="px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-sm">
+        <a href="../home-mobile/HomeMobile.html" class="flex items-center gap-gutter-sm">
+          <span class="w-2 h-2 rounded-full bg-secondary inline-block" aria-hidden="true"></span>
+          <span class="font-headline text-headline-sm text-on-surface">BinhPhuoc Cashew</span>
+        </a>
+
+        <div class="flex items-center gap-gutter-sm">
+          <button type="button" onclick="toggleLang(this)" class="px-2.5 py-1.5 rounded-sm border border-outline-variant font-label text-label-md text-on-surface-variant hover:border-primary hover:text-primary transition-colors cursor-pointer">
+            VI · EN
+          </button>
+          <button type="button" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Mở menu điều hướng" aria-expanded="false" onclick="toggleMobileNav(this)" class="inline-flex items-center justify-center w-10 h-10 rounded-full border border-outline-variant bg-surface-container-lowest text-on-surface hover:border-primary transition-colors cursor-pointer">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <nav id="mobile-nav" aria-label="Điều hướng di động" class="hidden border-t border-outline-variant bg-surface-container-low px-gutter-lg py-gutter-lg flex flex-col gap-gutter-md">
+        <a href="../home-mobile/HomeMobile.html" class="font-label text-label-lg text-on-surface-variant">Trang chủ</a>
+        <a href="../products-mobile/ProductsMobile.html" class="font-label text-label-lg text-on-surface-variant">Sản phẩm &amp; Tiêu chuẩn AFI</a>
+        <a href="../about-process-mobile/AboutProcessMobile.html" class="font-label text-label-lg text-primary">Vùng nguyên liệu &amp; Chế biến</a>
+        <a href="../export-certifications-mobile/ExportCertificationsMobile.html" class="font-label text-label-lg text-on-surface-variant">Năng lực xuất khẩu</a>
+        <a href="../contact-rfq-mobile/ContactRFQMobile.html" class="font-label text-label-lg text-on-surface-variant">Liên hệ &amp; Báo giá B2B</a>
+        <a href="../contact-rfq-mobile/ContactRFQMobile.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-5 py-2.5 bg-primary text-on-primary rounded-sm border border-primary font-label text-label-lg">
+          <span data-design-text-token="label-lg">Yêu cầu báo giá B2B</span>
+        </a>
+      </nav>
+    </header>
+
+    <main class="flex-1 flex flex-col">
+
+      <section class="px-gutter-lg py-gutter-xl flex flex-col gap-gutter-md">
+        <span class="font-label text-label-md uppercase text-gold-text">DI SẢN ĐẤT ĐỎ BAZAN</span>
+        <h1 class="font-display text-display-md-mobile text-on-surface text-balance">
+          Từ nông trại Bình Phước đến bàn ăn toàn cầu
+        </h1>
+        <p class="font-body text-body-md text-on-surface-variant text-pretty">
+          Tuyển chọn hạt điều thô chín rụng tự nhiên tại Bù Đăng, Phước Long và Đồng Phú trong vụ thu hoạch tháng 2–5 hàng năm.
+        </p>
+        <div class="aspect-[16/9] rounded-sm overflow-hidden border border-outline-variant bg-surface-container-low">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBRLSHxHYv6n8V5wRBSizqANO80EIxN90FokPiq_fJJTcU1F8IXYwSngZj2rWXuaWFFC7luv8xPKaLnY_MyrAYUQs9oMuDdJ_-srYpGNlImo4NwdIQxa4RabLa8V0IgoJd4-OSjQBFV1VhMlclIghK82ZS2vhpkwNJVWnFPivHokWdHZrdSrRA32v0tztv0W7sr2FpPjBJx-5pCaLzURpalBzgj-7thi7xCVlPqB-4AHQKTO5BxMqm6DPAcyb_L9Q" alt="Vườn điều Bình Phước" class="w-full h-full object-cover" data-stitch-original-src="dced42cacf03a6c8===../../images/cashew_harvest_orchard.jpg">
+        </div>
+        <div class="grid grid-cols-2 gap-gutter-md pt-gutter-sm border-t border-outline-variant">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-headline text-headline-md text-primary tabular-nums">420+</span>
+            <span class="font-body text-body-sm text-on-surface-variant">Hộ nông dân liên kết</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-headline text-headline-md text-primary tabular-nums">100%</span>
+            <span class="font-body text-body-sm text-on-surface-variant">Truy xuất theo mã lô</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="bg-surface-container-low border-y border-outline-variant px-gutter-lg py-gutter-xl flex flex-col gap-gutter-lg">
+        <div class="aspect-[3/4] rounded-sm overflow-hidden border border-outline-variant bg-surface-container">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDEZnepe7DVWBngNRaM20FYdy2vgInbjF75E3oUdPLS4tWVFJpvptHYGwQPtwmeR9dih7dyp8pkzLd_qFkWya2GWVD_q2R1McXVjSrbxM0pK4WMldRUhfFaTdGIOHs8Yvjdd8TwWtRPoDd5AnKbQ4SbRGgVJzJsIfNX5b0B-qaWELbOBXId4YyCvar48kPSDA68Yfb-T9oaRtFXcAj6U43NZdNqDhab-yLFWlnaPEPX0StWEvQLWCrzHr__XLoEJzy3" alt="Dây chuyền phân loại quang học" class="w-full h-full object-cover" data-stitch-original-src="9b202304a0f66725===../../images/processing_sorting_craft.jpg">
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md uppercase text-gold-text">QUY TRÌNH 6 BƯỚC</span>
+          <h2 class="font-headline text-headline-lg-mobile text-on-surface">Chế biến khép kín chuẩn BRCGS</h2>
+        </div>
+
+        <div class="divide-y divide-outline-variant border-y border-outline-variant">
+          <div class="py-gutter-md flex flex-col gap-gutter-xs">
+            <h3 class="font-headline text-headline-sm text-on-surface">Phân cỡ &amp; Hấp thủy nhiệt</h3>
+            <p class="font-body text-body-md text-on-surface-variant">Hấp hơi nước áp suất thấp giúp tách dầu vỏ cứng mà không làm chín nhân.</p>
+          </div>
+          <div class="py-gutter-md flex flex-col gap-gutter-xs">
+            <h3 class="font-headline text-headline-sm text-on-surface">Cắt tách vỏ tự động</h3>
+            <p class="font-body text-body-md text-on-surface-variant">Hệ thống dao cắt hiệu chỉnh theo cỡ hạt, đạt tỷ lệ nguyên hạt trên 92%.</p>
+          </div>
+          <div class="py-gutter-md flex flex-col gap-gutter-xs">
+            <h3 class="font-headline text-headline-sm text-on-surface">Sấy hồi ẩm &amp; Bóc vỏ lụa khí nén</h3>
+            <p class="font-body text-body-md text-on-surface-variant">Giữ độ ẩm nhân 4.5%–5.0%, không dùng hóa chất tẩy trắng.</p>
+          </div>
+          <div class="py-gutter-md flex flex-col gap-gutter-xs">
+            <h3 class="font-headline text-headline-sm text-on-surface">Tách màu quang học &amp; X-Ray</h3>
+            <p class="font-body text-body-md text-on-surface-variant">Camera đa phổ và máy dò kim loại X-Ray đảm bảo an toàn thực phẩm.</p>
+          </div>
+          <div class="py-gutter-md flex flex-col gap-gutter-xs">
+            <h3 class="font-headline text-headline-sm text-on-surface">Rang thủ công hoặc đóng nhân sống</h3>
+            <p class="font-body text-body-md text-on-surface-variant">Dây chuyền riêng biệt chống nhiễm chéo cho đơn hàng B2B và B2C.</p>
+          </div>
+          <div class="py-gutter-md flex flex-col gap-gutter-xs">
+            <h3 class="font-headline text-headline-sm text-on-surface">Hút chân không nạp khí Nitơ</h3>
+            <p class="font-body text-body-md text-on-surface-variant">Bảo quản độ giòn tươi lên đến 18 tháng trong túi 22.68 kg.</p>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Mobile Shared Footer -->
+    <footer class="bg-primary text-on-primary px-gutter-lg py-gutter-xl flex flex-col gap-gutter-lg">
+      <div class="flex flex-col gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="w-2 h-2 rounded-full bg-secondary inline-block" aria-hidden="true"></span>
+          <span class="font-headline text-headline-sm text-on-primary">BinhPhuoc Cashew</span>
+        </div>
+        <p class="font-body text-body-sm text-primary-container">Nhà máy: KCN Bắc Đồng Phú, Tỉnh Bình Phước · VP Xuất khẩu: Q.1, TP.HCM</p>
+      </div>
+
+      <div class="flex flex-col gap-gutter-sm">
+        <span class="font-label text-label-md uppercase text-secondary-container">Danh mục</span>
+        <div class="grid grid-cols-2 gap-gutter-sm font-body text-body-sm text-primary-container">
+          <a href="../home-mobile/HomeMobile.html">Trang chủ</a>
+          <a href="../products-mobile/ProductsMobile.html">Sản phẩm &amp; AFI</a>
+          <a href="../about-process-mobile/AboutProcessMobile.html">Vùng nguyên liệu</a>
+          <a href="../export-certifications-mobile/ExportCertificationsMobile.html">Năng lực xuất khẩu</a>
+          <a href="../contact-rfq-mobile/ContactRFQMobile.html">Liên hệ B2B</a>
+        </div>
+      </div>
+
+      <div class="pt-gutter-md border-t border-outline flex flex-col gap-gutter-xs font-body text-body-sm text-primary-container">
+        <span>export@binhphuoccashew.vn · <span class="tabular-nums">+84 271 388 9420</span></span>
+        <span>© 2026 BinhPhuoc Cashew JSC. BRCGS AA · HACCP · Organic</span>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    function toggleMobileNav(btn) {
+      var nav = document.getElementById('mobile-nav');
+      if (!nav) return;
+      var isHidden = nav.classList.contains('hidden');
+      nav.classList.toggle('hidden');
+      btn.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
+    }
+    function toggleLang(btn) {
+      btn.textContent = btn.textContent.trim() === 'VI · EN' ? 'EN · VI' : 'VI · EN';
+    }
+  </script>
+
+
+</body></html>
