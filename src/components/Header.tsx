@@ -22,13 +22,13 @@ export function Header({ lang, activePage, onNavigate, onToggleLang }: HeaderPro
   return (
     <header className="sticky top-0 z-40 bg-surface border-b border-outline-variant">
       <div className="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin py-gutter-md flex items-center justify-between gap-8">
-        {/* Zone 1: Custom BinhPhuoc Cashew emblem & wordmark */}
+        {/* Zone 1: BP Cashew wordmark */}
         <button
           type="button"
           onClick={() => handleNavClick('home')}
           className="group inline-flex items-center text-left whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary rounded-sm"
         >
-          <BrandLogo variant="light" />
+          <BrandLogo variant="light" showIcon={false} />
         </button>
 
         {/* Zone 2: Clean single-line navigation links */}

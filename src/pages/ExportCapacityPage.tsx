@@ -1,5 +1,6 @@
-import { CERTIFICATIONS, SHIPPING_CORRIDORS } from '../data/cashewData';
+import { CERTIFICATIONS, IMAGES, SHIPPING_CORRIDORS } from '../data/cashewData';
 import type { Language } from '../types';
+import { ResilientImage } from '../components/ResilientImage';
 
 interface ExportCapacityPageProps {
   lang: Language;
@@ -33,38 +34,63 @@ export function ExportCapacityPage({ lang }: ExportCapacityPageProps) {
 
   return (
     <div className="flex-1 flex flex-col">
-      {/* Asymmetric Header & Key Capacity Figures */}
-      <section className="max-w-7xl mx-auto w-full px-gutter-lg lg:px-page-margin py-gutter-xl lg:py-section-lg border-b border-outline-variant">
-        <div className="grid grid-cols-12 gap-gutter-lg lg:gap-gutter-xl items-start">
-          <div className="col-span-12 lg:col-span-7 flex flex-col gap-gutter-md">
-            <span className="font-label text-label-md uppercase text-gold-text">
-              {isVi ? 'HẠ TẦNG XUẤT NHẬP KHẨU' : 'EXPORT INFRASTRUCTURE'}
-            </span>
-            <h1 className="font-display text-display-md-mobile lg:text-display-md text-on-surface text-balance">
-              {isVi
-                ? 'Năng lực cung ứng ổn định & Chuẩn mực kiểm định quốc tế'
-                : 'Reliable Annual Supply & Global Quality Assurance'}
-            </h1>
-            <p className="font-body text-body-md lg:text-body-lg text-on-surface-variant max-w-prose text-pretty">
-              {isVi
-                ? 'Nhà máy chế biến diện tích 28.000 m² tại Bình Phước vận hành liên tục quanh năm, đáp ứng hợp đồng dài hạn theo quý và năm cho các nhà nhập khẩu tại Châu Âu, Bắc Mỹ, Nhật Bản và Trung Đông.'
-                : 'Our 28,000 m² processing facility in Binh Phuoc operates year-round, fulfilling quarterly and annual contracts for importers across Europe, North America, Japan, and the Middle East.'}
-            </p>
-          </div>
+      {/* Full-Width Background Header & Key Capacity Figures */}
+      <section className="relative w-full overflow-hidden border-b border-outline-variant bg-on-primary-container">
+        {/* Layer 1: Full-Bleed Orchard Media & Warm Contrast Scrims */}
+        <div className="absolute inset-0">
+          <ResilientImage
+            src={IMAGES.harvestOrchard}
+            eager
+            className="w-full h-full object-cover object-center"
+            alt={
+              isVi
+                ? 'Vườn điều Bình Phước trên nền đất đỏ bazan dưới ánh bình minh'
+                : 'Binh Phuoc cashew orchard on red basalt soil at sunrise'
+            }
+          />
+          <div
+            aria-hidden="true"
+            className="absolute inset-0 bg-gradient-to-r from-[#1E1E1E]/92 via-[#2F1502]/78 to-[#1E1E1E]/45"
+          />
+          <div
+            aria-hidden="true"
+            className="absolute inset-0 bg-gradient-to-t from-[#1E1E1E]/75 via-transparent to-transparent"
+          />
+        </div>
 
-          <div className="col-span-12 lg:col-span-5 grid grid-cols-2 gap-gutter-md">
-            {kpis.map((kpi) => (
-              <div
-                key={kpi.label}
-                className="bg-surface-container-lowest border border-outline-variant rounded-sm p-gutter-md lg:p-gutter-lg flex flex-col gap-gutter-xs"
-              >
-                <span className="font-headline text-headline-md lg:text-headline-lg text-primary tabular-nums">
-                  {kpi.value}
-                </span>
-                <span className="font-label text-label-md uppercase text-gold-text">{kpi.label}</span>
-                <span className="font-body text-body-sm text-on-surface-variant">{kpi.sub}</span>
-              </div>
-            ))}
+        {/* Layer 2: Foreground Editorial Copy & 2x2 KPI Grid */}
+        <div className="relative z-10 max-w-7xl mx-auto w-full px-gutter-lg lg:px-page-margin py-gutter-xl lg:py-section-lg">
+          <div className="grid grid-cols-12 gap-gutter-lg lg:gap-gutter-xl items-center">
+            <div className="col-span-12 lg:col-span-7 flex flex-col gap-gutter-md">
+              <span className="font-label text-label-md uppercase text-secondary">
+                {isVi ? 'HẠ TẦNG XUẤT NHẬP KHẨU' : 'EXPORT INFRASTRUCTURE'}
+              </span>
+              <h1 className="font-display text-display-md-mobile lg:text-display-md text-on-primary text-balance">
+                {isVi
+                  ? 'Năng lực cung ứng ổn định & Chuẩn mực kiểm định quốc tế'
+                  : 'Reliable Annual Supply & Global Quality Assurance'}
+              </h1>
+              <p className="font-body text-body-md lg:text-body-lg text-primary-container max-w-prose text-pretty">
+                {isVi
+                  ? 'Nhà máy chế biến diện tích 28.000 m² tại Bình Phước vận hành liên tục quanh năm, đáp ứng hợp đồng dài hạn theo quý và năm cho các nhà nhập khẩu tại Châu Âu, Bắc Mỹ, Nhật Bản và Trung Đông.'
+                  : 'Our 28,000 m² processing facility in Binh Phuoc operates year-round, fulfilling quarterly and annual contracts for importers across Europe, North America, Japan, and the Middle East.'}
+              </p>
+            </div>
+
+            <div className="col-span-12 lg:col-span-5 grid grid-cols-2 gap-gutter-md">
+              {kpis.map((kpi) => (
+                <div
+                  key={kpi.label}
+                  className="bg-[#1E1E1E]/65 backdrop-blur-sm border border-on-primary/20 rounded-sm p-gutter-md lg:p-gutter-lg flex flex-col gap-gutter-xs"
+                >
+                  <span className="font-headline text-headline-md lg:text-headline-lg text-on-primary tabular-nums">
+                    {kpi.value}
+                  </span>
+                  <span className="font-label text-label-md uppercase text-secondary">{kpi.label}</span>
+                  <span className="font-body text-body-sm text-primary-container">{kpi.sub}</span>
+                </div>
+              ))}
+            </div>
           </div>
         </div>
       </section>

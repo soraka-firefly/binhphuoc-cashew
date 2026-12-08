@@ -14,27 +14,50 @@ export function HomePage({ lang, onNavigate, onOpenProductsTab }: HomePageProps)
 
   return (
     <div className="flex-1 flex flex-col">
-      {/* Asymmetric Editorial Hero */}
-      <section className="max-w-7xl mx-auto w-full px-gutter-lg lg:px-page-margin py-gutter-xl lg:py-section-lg">
-        <div className="grid grid-cols-12 gap-gutter-lg lg:gap-gutter-xl items-center">
-          <div className="col-span-12 lg:col-span-7 flex flex-col gap-gutter-md lg:gap-gutter-lg pr-0 lg:pr-gutter-xl">
-            <span className="font-label text-label-md uppercase text-gold-text">
+      {/* Full-Width Background Editorial Hero */}
+      <section className="relative w-full overflow-hidden min-h-[560px] lg:min-h-[660px] flex items-center bg-on-primary-container">
+        {/* Layer 1: Full-Bleed Background Media & Contrast Scrims */}
+        <div className="absolute inset-0">
+          <ResilientImage
+            src={IMAGES.heroCashewMacro}
+            eager
+            className="w-full h-full object-cover object-center"
+            alt={
+              isVi
+                ? 'Ảnh chụp cận cảnh hạt điều rang Bình Phước W180 trên nền đá tự nhiên'
+                : 'Macro editorial photograph of roasted Binh Phuoc W180 cashew nuts on travertine stone'
+            }
+          />
+          <div
+            aria-hidden="true"
+            className="absolute inset-0 bg-gradient-to-r from-[#1E1E1E]/92 via-[#2F1502]/78 to-[#1E1E1E]/40"
+          />
+          <div
+            aria-hidden="true"
+            className="absolute inset-0 bg-gradient-to-t from-[#1E1E1E]/75 via-transparent to-transparent"
+          />
+        </div>
+
+        {/* Layer 2: Left-Aligned Foreground Editorial Content */}
+        <div className="relative z-10 max-w-7xl mx-auto w-full px-gutter-lg lg:px-page-margin py-gutter-xl lg:py-section-lg flex flex-col gap-gutter-xl lg:gap-section-md">
+          <div className="max-w-2xl flex flex-col gap-gutter-md lg:gap-gutter-lg">
+            <span className="font-label text-label-md uppercase text-secondary">
               {isVi
                 ? 'CHỈ DẪN ĐỊA LÝ BÌNH PHƯỚC · NIÊN VỤ 2026'
                 : 'BINH PHUOC GEOGRAPHICAL INDICATION · 2026 HARVEST'}
             </span>
-            <h1 className="font-display text-display-lg-mobile lg:text-display-lg text-on-surface text-balance">
+            <h1 className="font-display text-display-lg-mobile lg:text-display-lg text-on-primary text-balance">
               {isVi ? (
                 <>
-                  Tinh hoa hạt điều <em className="italic font-normal text-primary">đất đỏ bazan</em> vươn tầm thế giới
+                  Tinh hoa hạt điều <em className="italic font-normal text-secondary">đất đỏ bazan</em> vươn tầm thế giới
                 </>
               ) : (
                 <>
-                  Single-origin <em className="italic font-normal text-primary">red basalt</em> cashews for global trade
+                  Single-origin <em className="italic font-normal text-secondary">red basalt</em> cashews for global trade
                 </>
               )}
             </h1>
-            <p className="font-body text-body-md lg:text-body-lg text-on-surface-variant max-w-prose text-pretty">
+            <p className="font-body text-body-md lg:text-body-lg text-primary-container max-w-prose text-pretty">
               {isVi
                 ? 'Từ những vườn điều cổ thụ tại Bình Phước đến dây chuyền chế biến đạt chuẩn BRCGS, BinhPhuoc Cashew cung ứng nhân điều trắng chuẩn AFI cho đối tác nhập khẩu toàn cầu và dòng sản phẩm rang thủ công cho khách hàng sành vị.'
                 : 'From heritage orchards in Binh Phuoc to BRCGS AA-certified processing lines, BinhPhuoc Cashew supplies AFI-grade white kernels to global importers and wood-roasted gourmet tins for discerning consumers.'}
@@ -43,7 +66,7 @@ export function HomePage({ lang, onNavigate, onOpenProductsTab }: HomePageProps)
               <button
                 type="button"
                 onClick={() => onOpenProductsTab('b2b')}
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-gutter-sm px-5 py-2.5 bg-primary text-on-primary rounded-sm border border-primary hover:bg-on-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary transition-colors duration-state-change whitespace-nowrap shrink-0 cursor-pointer"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-gutter-sm px-5 py-2.5 bg-secondary text-on-secondary rounded-sm border border-secondary hover:bg-secondary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-on-primary transition-colors duration-state-change whitespace-nowrap shrink-0 cursor-pointer"
               >
                 <span className="font-label text-label-lg">
                   {isVi ? 'Khám phá phẩm cấp W180 – W320' : 'Explore W180 – W320 Grades'}
@@ -52,59 +75,47 @@ export function HomePage({ lang, onNavigate, onOpenProductsTab }: HomePageProps)
               <button
                 type="button"
                 onClick={() => onNavigate('contact', { includeSample: true })}
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-gutter-sm px-6 py-2.5 bg-transparent text-primary rounded-sm border border-primary hover:bg-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary transition-colors duration-state-change whitespace-nowrap shrink-0 cursor-pointer"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-gutter-sm px-6 py-2.5 bg-transparent text-on-primary rounded-sm border border-on-primary/70 hover:bg-on-primary/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary transition-colors duration-state-change whitespace-nowrap shrink-0 cursor-pointer"
               >
                 <span className="font-label text-label-lg">
                   {isVi ? 'Đặt mẫu thử xuất khẩu' : 'Order Export Samples'}
                 </span>
               </button>
             </div>
+          </div>
 
-            {/* Quiet Editorial Metrics Row */}
-            <div className="grid grid-cols-3 gap-gutter-md lg:gap-gutter-lg pt-gutter-lg lg:pt-gutter-xl border-t border-outline-variant">
+          {/* Bottom Anchor Row: Metrics Strip & Grade Caption */}
+          <div className="pt-gutter-lg lg:pt-gutter-xl border-t border-on-primary/20 flex flex-col lg:flex-row lg:items-end justify-between gap-gutter-lg">
+            <div className="grid grid-cols-3 gap-gutter-md lg:gap-gutter-xl max-w-2xl flex-1">
               <div className="flex flex-col gap-gutter-xs">
-                <span className="font-headline text-headline-sm lg:text-headline-md text-primary tabular-nums">
+                <span className="font-headline text-headline-sm lg:text-headline-md text-on-primary tabular-nums">
                   {isVi ? '12.000+' : '12,000+'}
                 </span>
-                <span className="font-body text-body-sm text-on-surface-variant">
+                <span className="font-body text-body-sm text-primary-container">
                   {isVi ? 'Tấn nhân điều xuất khẩu / năm' : 'Metric tons exported / year'}
                 </span>
               </div>
               <div className="flex flex-col gap-gutter-xs">
-                <span className="font-headline text-headline-sm lg:text-headline-md text-primary tabular-nums">28</span>
-                <span className="font-body text-body-sm text-on-surface-variant">
+                <span className="font-headline text-headline-sm lg:text-headline-md text-on-primary tabular-nums">28</span>
+                <span className="font-body text-body-sm text-primary-container">
                   {isVi ? 'Quốc gia tại EU, Mỹ, Nhật Bản' : 'Markets in EU, US & Japan'}
                 </span>
               </div>
               <div className="flex flex-col gap-gutter-xs">
-                <span className="font-headline text-headline-sm lg:text-headline-md text-primary tabular-nums">
+                <span className="font-headline text-headline-sm lg:text-headline-md text-on-primary tabular-nums">
                   ≤ 5.0%
                 </span>
-                <span className="font-body text-body-sm text-on-surface-variant">
+                <span className="font-body text-body-sm text-primary-container">
                   {isVi ? 'Độ ẩm tiêu chuẩn AFI quốc tế' : 'AFI standard moisture level'}
                 </span>
               </div>
             </div>
-          </div>
 
-          {/* Macro Focal Image (Asymmetric 5 cols) */}
-          <div className="col-span-12 lg:col-span-5 flex flex-col gap-gutter-sm">
-            <div className="aspect-[3/4] bg-surface-container-low rounded-sm overflow-hidden border border-outline-variant">
-              <ResilientImage
-                src={IMAGES.heroCashewMacro}
-                eager
-                alt={
-                  isVi
-                    ? 'Ảnh chụp cận cảnh hạt điều rang Bình Phước W180 trên nền đá tự nhiên'
-                    : 'Macro editorial photograph of roasted Binh Phuoc W180 cashew nuts on travertine stone'
-                }
-              />
-            </div>
-            <div className="flex items-center justify-between text-on-surface-variant">
-              <span className="font-label text-label-md text-on-surface-variant">
+            <div className="flex items-center justify-between lg:flex-col lg:items-end gap-gutter-xs shrink-0">
+              <span className="font-label text-label-md text-secondary">
                 {isVi ? 'Phẩm cấp W180 · King of Cashew' : 'Grade W180 · King of Cashew'}
               </span>
-              <span className="font-body text-body-sm tabular-nums text-on-surface-variant">
+              <span className="font-body text-body-sm tabular-nums text-primary-container">
                 {isVi ? '170–180 hạt / lb' : '170–180 kernels / lb'}
               </span>
             </div>
