@@ -46,7 +46,7 @@ export function HomePage({ lang, onNavigate, onOpenProductsTab }: HomePageProps)
                 ? 'CHỈ DẪN ĐỊA LÝ BÌNH PHƯỚC · NIÊN VỤ 2026'
                 : 'BINH PHUOC GEOGRAPHICAL INDICATION · 2026 HARVEST'}
             </span>
-            <h1 className="font-display text-display-lg-mobile lg:text-display-lg text-on-primary text-balance">
+            <h1 className="font-display text-display-lg-mobile lg:text-display-lg leading-[44px] lg:leading-[80px] text-on-primary text-balance">
               {isVi ? (
                 <>
                   Tinh hoa hạt điều <em className="italic font-normal text-secondary">đất đỏ bazan</em> vươn tầm thế giới

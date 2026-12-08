@@ -59,8 +59,8 @@ export function ExportCapacityPage({ lang }: ExportCapacityPageProps) {
         </div>
 
         {/* Layer 2: Foreground Editorial Copy & 2x2 KPI Grid */}
-        <div className="relative z-10 max-w-7xl mx-auto w-full px-gutter-lg lg:px-page-margin py-gutter-xl lg:py-section-lg">
-          <div className="grid grid-cols-12 gap-gutter-lg lg:gap-gutter-xl items-center">
+        <div className="relative z-10 max-w-7xl mx-auto w-full px-gutter-lg lg:px-page-margin py-14 lg:py-32 min-h-[520px] lg:min-h-[620px] flex items-center">
+          <div className="w-full grid grid-cols-12 gap-gutter-lg lg:gap-gutter-xl items-center">
             <div className="col-span-12 lg:col-span-7 flex flex-col gap-gutter-md">
               <span className="font-label text-label-md uppercase text-secondary">
                 {isVi ? 'HẠ TẦNG XUẤT NHẬP KHẨU' : 'EXPORT INFRASTRUCTURE'}
